@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-191032-85E9-EqualLengthSubsetProductsAllowNearFullNaturalDensity",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "c95a97e7ac88d499ebde051e402a48e19969e48f2801336b291afd2b608400bc",
+      "source": {
+        "revision": "08c68a15e26eeabdebdce276b21a7da39b8fcfe7",
+        "path": "README.md",
+        "sha256": "313b124813d2f1e8abe30b4deb7bb5b5ef8be58c34e0fcbff08fc1162cc8dc64",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Printed page 114, PDF page 26. Property P paragraph, from the definition by subset products to the first density question and the following report.",
+        "prior_credit": "Paul Erdős reports that Imre Z. Ruzsa answered the subset-product question negatively and obtained upper density strictly below one over Euler’s number. Declan Gessel supplies a later written disproof for natural density with a seven-eighths upper bound."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every real $\\varepsilon>0$, does there exist an infinite set $A$ of positive integers with property $P$ and natural density strictly greater than $1-\\varepsilon$?",
+          "title": "Near-full natural density with equal lengths for equal subset products",
+          "value": "Pins down the original density question for products of finite subsets so a formal disproof can be attributed to the exact question."
+        },
+        "zh": {
+          "statement": "对每个实数 $\\varepsilon>0$，是否存在具有性质 $P$ 的无限正整数集 $A$，其自然密度严格大于 $1-\\varepsilon$？",
+          "title": "子集等积必等长的无限集合能否具有接近一的自然密度",
+          "value": "将有限子集乘积的自然密度原问固定为可核验的命题，使形式化否证可对应原问。"
+        }
+      }
+    }
+  }
 }
